@@ -1,0 +1,6 @@
+{
+  "name": "Solv — Silicon-Gated Autonomous Settlement",
+  "description": "Silicon-gated execution vaults and autonomous proof-of-delivery settlement powered by TapeOut on-chain hardware circuits on X Layer Mainnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
