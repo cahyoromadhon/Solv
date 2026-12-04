@@ -13,8 +13,8 @@
 
 ## Live Deployment & Links
 
-- **Live dApp Interface:** [https://cahyoromadhon.github.io/solv/](https://cahyoromadhon.github.io/solv/)
-- **Source Repository:** [https://github.com/cahyoromadhon/solv](https://github.com/cahyoromadhon/solv)
+- **Live dApp Interface:** [https://cahyoromadhon.github.io/Solv/](https://cahyoromadhon.github.io/Solv/)
+- **Source Repository:** [https://github.com/cahyoromadhon/Solv](https://github.com/cahyoromadhon/Solv)
 - **Target Network:** X Layer Mainnet (`Chain ID: 196`)
 
 ---
